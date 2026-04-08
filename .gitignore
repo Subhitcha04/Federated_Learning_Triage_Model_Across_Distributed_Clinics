@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pkl
+*.keras
+clinic_c_model/
+server/logs/*.jsonl
+server/logs/*.png
+server/rl_schedule.json
+data/*.csv
+!data/raw/.gitkeep
+.env
